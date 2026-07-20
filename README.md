@@ -1,6 +1,6 @@
 # Smart AI Attendance System
 
-![Hero Image](screenshots/hero.png)
+![Hero Image](screenshots/loginscreen.jpeg)
 
 A full-stack, real-time facial recognition attendance system. It leverages Deep Learning for high-accuracy biometric identification and a Flutter frontend for dynamic, real-time analytics and monitoring.
 
@@ -30,12 +30,16 @@ The frontend is a cross-platform application built with Flutter (Dart).
 ## UI Showcase
 
 ### Live Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.jpeg)
 *The main dashboard displaying real-time synchronization with the hardware scanner.*
 
 ### Real-Time Analytics
-![Analytics](screenshots/analytics.png)
+![Analytics](screenshots/analytics.jpeg)
 *Dynamic graphs rendering attendance thresholds and class averages.*
+
+### Manual Attendance & Profile
+![Manual Attendance](screenshots/manualattendance.jpeg)
+![Teacher Profile](screenshots/teacherprofile.jpeg)
 
 ---
 
